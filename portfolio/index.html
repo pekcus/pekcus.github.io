@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Portfolio | Veronica Reingold</title>
+	<link rel="icon" href="../favicon.gif">
+	<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Serif:opsz@8..144&display=swap">
+	<link rel="stylesheet" href="../style.css">
+	<style>
+		body { margin: 3vh auto; max-width: 900px; text-align: center; }
+		main { padding: clamp(10px, 3vw, 28px); }
+		h1 { font-size: clamp(32px, 6vw, 52px); }
+		h1 img { display: inline; vertical-align: middle; width: 1em; }
+		.controls {
+			display: flex;
+			align-items: center;
+			justify-content: space-between;
+			margin: 10px 0 18px;
+			padding-top: 14px;
+			border-top: 2px dashed var(--c2);
+		}
+		button {
+			width: 46px;
+			height: 46px;
+			border: 2px solid var(--c2);
+			border-radius: 50%;
+			background: var(--c4);
+			color: inherit;
+			font: 30px/1 sans-serif;
+			cursor: pointer;
+		}
+		button:hover { background: white; }
+		#position { font-size: 15px; }
+		figure { margin: 0; }
+		h2 {
+			background: none;
+			font-size: clamp(18px, 4vw, 28px);
+			line-height: 1.2;
+			padding: 0;
+		}
+		.photos {
+			display: flex;
+			align-items: center;
+			justify-content: center;
+			gap: 2%;
+			height: min(56vh, 63vw, 560px);
+		}
+		.photos img {
+			width: auto;
+			max-width: 49%;
+			max-height: 100%;
+			margin: 0;
+			border-radius: 6px;
+		}
+		.photos img:only-child { max-width: 100%; }
+		.photos:has(img:nth-child(3)) img { max-width: 32%; }
+		figcaption { max-width: 62ch; margin: 16px auto 0; text-align: left; }
+	</style>
+</head>
+<body>
+	<main aria-label="Craft portfolio" aria-roledescription="carousel">
+		<h1><img src="../images/pixels/bunny.gif" alt=""> Portfolio</h1>
+		<div class="controls">
+			<button id="previous" aria-label="Previous craft">&#8592;</button>
+			<div aria-live="polite" aria-atomic="true">
+				<h2 id="title"></h2>
+				<span id="position"></span>
+			</div>
+			<button id="next" aria-label="Next craft">&#8594;</button>
+		</div>
+
+		<figure data-title="Felt Ornaments">
+			<div class="photos">
+				<img src="../images/crafts/Felt-Ornaments-1.jpg" alt="Three handmade animal ornaments on a table">
+				<img src="../images/crafts/Felt-Ornaments-2.jpg" alt="The ornaments hanging on a Christmas tree">
+			</div>
+			<figcaption>I cut the felt pieces from templates, making these ornaments an easy first sewing project. I layered the appliqués, finished the edges with blanket stitch and added embroidery and beads to the bird and pear.</figcaption>
+		</figure>
+
+		<figure data-title="Orion" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Orion-1.jpg" alt="A miniature dog in a hanging garden" loading="lazy">
+				<img src="../images/crafts/Orion-2.jpg" alt="Orion beside the miniature dog" loading="lazy">
+			</div>
+			<figcaption>I imagined my dog Orion as a Calico Critter and designed the whole scene without templates or instructions. I needle felted his miniature likeness and sewed the felt cactus planter by hand.</figcaption>
+		</figure>
+
+		<figure data-title="Ganymede" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Ganymede-1.jpg" alt="A felted yellow bird perched on moss" loading="lazy">
+				<img src="../images/crafts/Ganymede-2.jpg" alt="Reference image of Ganymede on a branch" loading="lazy">
+			</div>
+			<figcaption>I designed Ganymede from scratch, crocheting the bird’s base and needle felting the coloured wool directly onto it. I also crocheted the moss and needle felted the pink flowers.</figcaption>
+		</figure>
+
+		<figure data-title="Book Cover" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Book-Cover.jpg" alt="A pink textile book cover with a floral center" loading="lazy">
+			</div>
+			<figcaption>I designed this book cover around simple crocheted rectangles, making it an easy project for beginners. I finished mine with scalloped edging and an embroidered floral appliqué.</figcaption>
+		</figure>
+
+		<figure data-title="Fandom Tapestry Squares" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Fandom-Tapestry-Squares-1.jpg" alt="Four pink and white squares with different motifs" loading="lazy">
+				<img src="../images/crafts/Fandom-Tapestry-Squares-2.jpg" alt="A pink monkey motif on white fabric" loading="lazy">
+			</div>
+			<figcaption>I turned some of my favourite game icons into tapestry crochet squares. By adjusting where I changed colours from row to row, I used the natural lean of the stitches to smooth out curves and diagonals.</figcaption>
+		</figure>
+
+		<figure data-title="Beret Bunny" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Beret-Bunny.jpg" alt="A crocheted bunny beside its illustrated inspiration" loading="lazy">
+			</div>
+			<figcaption>I turned my bunny illustration into a crocheted doll with a beret shaped like a plum. I also crocheted a matching beret for myself!</figcaption>
+		</figure>
+
+		<figure data-title="Blupee" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Blupee-1.jpg" alt="Side view of a crocheted Blupee" loading="lazy">
+				<img src="../images/crafts/Blupee-2.jpg" alt="Front view of the Blupee with long, yellow-speckled ears" loading="lazy">
+				<img src="../images/crafts/Blupee-3.png" alt="Reference image of a glowing Blupee" loading="lazy">
+			</div>
+			<figcaption>I crocheted both the owl and the tie-on bonnet that turns it into a Blupee. I used embroidery to echo the leaf pattern of the character’s glowing ears.</figcaption>
+		</figure>
+
+		<figure data-title="Chopper" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Chopper-1.jpg" alt="A crocheted reindeer with antlers" loading="lazy">
+				<img src="../images/crafts/Chopper-2.jpg" alt="A second view of Chopper" loading="lazy">
+				<img src="../images/crafts/Chopper-3.webp" alt="Reference image of Chopper wearing a pink hat" loading="lazy">
+			</div>
+			<figcaption>I designed my own amigurumi pattern for Chopper, from the tips of his antlers down to his hooves.</figcaption>
+		</figure>
+
+		<figure data-title="Chao" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Chao-1.jpg" alt="A blue crocheted Chao with yellow feet" loading="lazy">
+				<img src="../images/crafts/Chao-1.webp" alt="Reference image of a blue Chao with a floating yellow ball" loading="lazy">
+			</div>
+			<figcaption>I crocheted Chao in the round and used embroidery to soften the transition from yellow to blue.</figcaption>
+		</figure>
+
+		<figure data-title="Alien" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Alien-1.jpg" alt="A dark blue crocheted alien with a long tail" loading="lazy">
+				<img src="../images/crafts/Alien-2.jpg" alt="The alien held up by its tail" loading="lazy">
+			</div>
+			<figcaption>I designed and wrote a crochet pattern for a soft, floppy take on the xenomorph.</figcaption>
+		</figure>
+
+		<figure data-title="Tyranid" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Tyranid-1.jpg" alt="A small green and blue crocheted Tyranid" loading="lazy">
+				<img src="../images/crafts/Tyranid-2.webp" alt="Reference drawing of a plump Tyranid labeled 'Full of biomass'" loading="lazy">
+			</div>
+			<figcaption>This artist’s take on a Tyranid Ripper inspired me to draft my own crochet pattern for the little guy.</figcaption>
+		</figure>
+
+		<figure data-title="Baby Yoda" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Baby-Yoda.jpg" alt="Crocheted Baby Yoda in a tan robe" loading="lazy">
+			</div>
+			<figcaption>I followed a crochet pattern for Baby Yoda, then drafted my own sewing pattern for his robe.</figcaption>
+		</figure>
+
+		<figure data-title="Disney Ornaments" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Disney-Ornaments.jpg" alt="Handmade Disney ornaments on a Christmas tree" loading="lazy">
+			</div>
+			<figcaption>I adapted the same crocheted sphere for four Disney ornaments. Colour changes define Mickey’s shorts, while increases around Daisy’s waist give her skirt its flare.</figcaption>
+		</figure>
+
+		<figure data-title="Godzilla Cross Stitch" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Godzilla-Cross-Stitch.jpg" alt="A cross-stitched Godzilla above a stitched message" loading="lazy">
+			</div>
+			<figcaption>Inspired by similar cross-stitch pieces, I designed my own pixel art pattern for this Godzilla piece.</figcaption>
+		</figure>
+
+		<figure data-title="Bead Embroidery" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Bead-Embroidery.jpg" alt="A flower in an embroidery hoop on patterned fabric" loading="lazy">
+			</div>
+			<figcaption>I sewed myself a patchwork dress from old shirts, then embroidered flowers and added beads by hand.</figcaption>
+		</figure>
+
+		<figure data-title="Knit Sweater" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Knit-Sweater.jpg" alt="A striped cardigan with pink trim and contrasting pockets" loading="lazy">
+			</div>
+			<figcaption>I designed this cardigan to my measurements, knit the panels flat and sewed them together. For the ladybug appliqués, I combined crochet, needle felting and embroidery, using French knots for the spots.</figcaption>
+		</figure>
+
+		<figure data-title="Ribgage Vest" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Ribgage-Vest.jpg" alt="A rib cage design on a green top" loading="lazy">
+			</div>
+			<figcaption>I varied the length of each crocheted rib to shape the vest around the body. A line of contrasting stitches follows each opening to define the curves.</figcaption>
+		</figure>
+
+		<figure data-title="Student's Project" hidden>
+			<div class="photos">
+				<img src="../images/crafts/Students-Project.jpg" alt="A small crochet swatch with a handwritten label" loading="lazy">
+			</div>
+			<figcaption>In a two-hour lesson, I taught a student to crochet, starting with his first slip knot. We used a large hook so he could see each stitch clearly. By the end, he’d crocheted several rows with excellent tension.</figcaption>
+		</figure>
+	</main>
+
+	<script>
+		const crafts = document.querySelectorAll('figure');
+		let current = 0;
+
+		function showCraft(index) {
+			crafts[current].hidden = true;
+			current = (index + crafts.length) % crafts.length;
+			crafts[current].hidden = false;
+			document.querySelector('#title').textContent = crafts[current].dataset.title;
+			document.querySelector('#position').textContent = (current + 1) + ' / ' + crafts.length;
+		}
+
+		document.querySelector('#previous').onclick = () => showCraft(current - 1);
+		document.querySelector('#next').onclick = () => showCraft(current + 1);
+		document.addEventListener('keydown', event => {
+			if (event.altKey || event.ctrlKey || event.metaKey) return;
+			if (event.key === 'ArrowLeft') showCraft(current - 1);
+			if (event.key === 'ArrowRight') showCraft(current + 1);
+		});
+		showCraft(0);
+	</script>
+</body>
+</html>
